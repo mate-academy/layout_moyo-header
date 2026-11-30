@@ -1,3 +1,7 @@
+:root {
+  --blue-color: #00acdc;
+}
+
 body {
   font-family: Roboto, sans-serif;
   font-weight: 500;
@@ -10,20 +14,20 @@ body {
   width: 100%;
   display: flex;
   justify-content: space-between;
+  padding: 0 50px;
 }
 
 .header__logo {
   width: 40px;
   height: 40px;
-  object-fit: cover;
-  margin: 10px 0 10px 50px;
 }
 
 .header__nav-list {
   display: flex;
   align-items: center;
-  margin: 22px 50px 22px 0;
   list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .header__nav-link {
@@ -36,11 +40,11 @@ body {
 }
 
 .header__nav-link:hover {
-  color: #00acdc;
+  color: var(--blue-color);
 }
 
 .is-active {
-  color: #00acdc;
+  color: var(--blue-color);
   position: relative;
 }
 
@@ -48,7 +52,7 @@ body {
   width: 100%;
   height: 4px;
   content: '';
-  background-color: #00acdc;
+  background-color: var(--blue-color);
   border-radius: 16px;
   position: absolute;
   bottom: 0;
