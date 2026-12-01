@@ -2,16 +2,16 @@ html {
   font-weight: 500;
   font-size: 12px;
   font-family: Roboto, sans-serif;
+  text-transform: uppercase;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+  --blue: #00acdc;
 }
 
 body {
   margin: 0;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
 
 .nav {
@@ -45,7 +45,7 @@ body {
 }
 
 .link:hover {
-  color: #00acdc;
+  color: var(--blue);
 }
 
 .list-1:not(:last-child) {
@@ -55,7 +55,7 @@ body {
 .link.is-active::after {
   content: '';
   height: 4px;
-  background-color: #00acdc;
+  background-color: var(--blue);
   display: block;
   position: absolute;
   width: 100%;
@@ -70,5 +70,5 @@ body {
 }
 
 .is-active {
-  color: #00acdc;
+  color: var(--blue);
 }
