@@ -1,9 +1,11 @@
 body {
   margin: 0;
   font-family: Roboto, sans-serif;
+
+  --text-color: #00acdc;
 }
 
-header {
+.header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -17,7 +19,6 @@ header {
 }
 
 .header__nav-list {
-  height: 60px;
   margin: 0;
   padding: 0;
   display: flex;
@@ -25,7 +26,7 @@ header {
   list-style: none;
 }
 
-.header__nav-list li {
+.header__nav-item {
   margin-right: 20px;
   text-align: center;
   text-transform: uppercase;
@@ -33,32 +34,33 @@ header {
   font-weight: 500;
 }
 
-.header__nav-list li:last-child {
+.header__nav-item:last-child {
   margin-right: 0;
 }
 
 .header__nav-link {
+  height: 60px;
+  display: flex;
+  line-height: 60px;
   position: relative;
   text-decoration: none;
   color: #000;
-  text-align: center;
 }
 
 .header__nav-link:hover {
-  color: #00acdc;
+  color: var(--text-color);
 }
 
 .is-active::after {
   position: absolute;
-  bottom: -22px;
+  bottom: 0;
   content: '';
-  display: block;
   width: 100%;
   height: 4px;
   border-radius: 8px;
-  background-color: #00acdc;
+  background-color: var(--text-color);
 }
 
 .is-active {
-  color: #00acdc;
+  color: var(--text-color);
 }
