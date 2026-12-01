@@ -4,8 +4,6 @@ body {
   font-family: Roboto, sans-serif;
   font-weight: 500;
   font-style: normal;
-  font-stretch: normal;
-
 }
 
 *,
@@ -14,16 +12,14 @@ body {
   box-sizing: border-box;
 }
 
-
 ul {
   margin: 0;
   padding: 0;
-  list-style-type: none;
+  list-style: none;
 }
 
 a {
   text-decoration: none;
-  color: inherit;
 }
 
 /* Header */
@@ -31,8 +27,10 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
+
   width: 100%;
-  padding: 0 50px;
+  height: 96px;
+  padding: 0 26px;
 }
 
 .logo {
@@ -40,7 +38,7 @@ a {
   align-items: center;
 }
 
-/* Nav */
+/* Navigation */
 .nav-list {
   display: flex;
   align-items: center;
@@ -51,25 +49,27 @@ a {
   align-items: center;
 }
 
-/* Indents via margin (no gap) */
 .nav-item + .nav-item {
   margin-left: 20px;
 }
 
-/* Nav links: height set here, no padding, text centered */
 .nav-link {
   position: relative;
+
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 60px;
+
+  height: 90px;
   padding: 0;
+
   font-size: 12px;
   font-weight: 500;
   line-height: 1;
-  text-transform: uppercase;
-  text-align: center;
   color: #000;
+  text-align: center;
+  text-transform: uppercase;
+
   transition: color 0.2s;
 }
 
@@ -77,17 +77,19 @@ a {
   color: #00acdc;
 }
 
-/* Active link underline via ::after */
 .nav-link.is-active {
   color: #00acdc;
 }
 
 .nav-link.is-active::after {
   content: "";
+
   position: absolute;
-  left: 0;
   right: 0;
   bottom: 0;
-  height: 2px;
+  left: 0;
+
+  height: 4px;
+
   background-color: #00acdc;
 }
