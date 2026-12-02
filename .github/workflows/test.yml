@@ -1,12 +1,12 @@
+
 name: Test
 
 on:
   pull_request:
-    branches: [ master ]
+    branches: [master]
 
 jobs:
   build:
-
     runs-on: ubuntu-latest
 
     strategy:
@@ -14,16 +14,26 @@ jobs:
         node-version: [20.x]
 
     steps:
-    - uses: actions/checkout@v2
-    - name: Use Node.js ${{ matrix.node-version }}
-      uses: actions/setup-node@v1
-      with:
-        node-version: ${{ matrix.node-version }}
-    - run: npm install
-    - run: npm test
-    - name: Upload HTML report(backstop data)
-      if: ${{ always() }}
-      uses: actions/upload-artifact@v4
-      with:
-        name: report
-        path: backstop_data
+      - uses: actions/checkout@v2
+
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v1
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - run: npm install
+
+      - name: Start local server
+        run: |
+          python3 -m http.server 5500 \
+            --directory . > /tmp/server.log 2>&1 &
+          sleep 2
+
+      - run: npm test
+
+      - name: Upload HTML report(backstop data)
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: report
+          path: backstop_data
