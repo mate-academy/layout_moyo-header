@@ -1,4 +1,8 @@
 
+:root {
+  --blue-color: #00acdc;
+}
+
 body {
   margin: 0;
   font-family: Roboto, sans-serif;
@@ -6,42 +10,29 @@ body {
   font-style: normal;
 }
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+.nav-list {
+  display: flex;
+  align-items: center;
 
-ul {
   margin: 0;
   padding: 0;
+
   list-style: none;
 }
 
-a {
-  text-decoration: none;
-}
-
-/* Header */
 .header {
   display: flex;
   align-items: center;
   justify-content: space-between;
 
   width: 100%;
-  height: 96px;
   padding: 0 26px;
 }
 
 .logo {
   display: flex;
   align-items: center;
-}
-
-/* Navigation */
-.nav-list {
-  display: flex;
-  align-items: center;
+  text-decoration: none;
 }
 
 .nav-item {
@@ -60,7 +51,8 @@ a {
   align-items: center;
   justify-content: center;
 
-  height: 90px;
+  box-sizing: border-box;
+  height: 60px;
   padding: 0;
 
   font-size: 12px;
@@ -68,17 +60,18 @@ a {
   line-height: 1;
   color: #000;
   text-align: center;
+  text-decoration: none;
   text-transform: uppercase;
 
   transition: color 0.2s;
 }
 
 .nav-link:hover {
-  color: #00acdc;
+  color: var(--blue-color);
 }
 
 .nav-link.is-active {
-  color: #00acdc;
+  color: var(--blue-color);
 }
 
 .nav-link.is-active::after {
@@ -91,5 +84,5 @@ a {
 
   height: 4px;
 
-  background-color: #00acdc;
+  background-color: var(--blue-color);
 }
