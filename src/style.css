@@ -1,3 +1,95 @@
 body {
   margin: 0;
+  font-family: Roboto, sans-serif;
 }
+
+a {
+  text-decoration: none;
+  color: #000;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.moyo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+}
+
+.moyo-header__logo img {
+  display: block;
+  height: 40px;
+  width: 40px;
+}
+
+.moyo-header__nav {
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.moyo-header__nav-item:not(:last-child) {
+  list-style: none;
+  margin-right: 20px;
+}
+
+.moyo-header__nav-item a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 60px;
+}
+
+.moyo-header__nav-item a:hover {
+  color: #00acdc;
+}
+
+.moyo-header__nav-item a.is-active {
+  color: #00acdc;
+}
+
+.is-active::after {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: '';
+  height: 4px;
+  border-radius: 8px;
+  background-color: #00acdc;
+}
+
+/* .moyo-header__nav-item a {
+  position: relative;
+  transition: color 0.3s linear;
+
+  &::after {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -5px;
+    content: '';
+    height: 2px;
+    border-radius: 10px;
+    background-color: transparent;
+    transition: background-color 0.3s linear;
+  }
+}
+
+.moyo-header__nav-item a:active {
+  color: #00acdc;
+
+  &::after {
+    background-color: #00acdc;
+  }
+}
+
+.moyo-header__nav-item a:hover {
+  color: #00acdc;
+
+  &::after {
+    background-color: transparent;
+  }
+} */
