@@ -21,27 +21,32 @@ body {
   background-color: #fff;
 }
 
-.header > img {
+.header .logo {
   width: 40px;
   height: 40px;
 }
 
 .nav__list {
   list-style: none;
-  padding-left: 0;
-  margin-left: 0;
   display: flex;
   align-items: center;
-  gap: 20px;
   height: 100%;
 }
 
-a {
-  text-decoration: none;
-  color: #000;
+.nav__item {
+  margin: 0 10px;
+}
+
+.nav__item:nth-child(1) {
+  margin-left: 0;
+}
+
+.nav__item:nth-child(8) {
+  margin-right: 0;
 }
 
 .nav__link {
+  color: #000;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -71,4 +76,8 @@ a {
 
   background-color: #00ACDC;
   border-radius: 2px;
+}
+
+.nav__item:nth-child(4) .nav__link {
+  color: #00ACDC;
 }
