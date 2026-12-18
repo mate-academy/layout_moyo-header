@@ -40,4 +40,4 @@ The page should match the design Pixel Perfect: all the sizes, colors and distan
 - [x] Pseudo-element is used for a blue line below the active link
 - [x] Code follows all the [Code Style Rules ❗️](./checklist.md)
 - [x] The Google Fonts Configuration follows requirements. 
-![logo](./assets/image.png)
+![Moyo logo](./assets/image.png)
