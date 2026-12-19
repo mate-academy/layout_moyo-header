@@ -1,10 +1,13 @@
+:root {
+  --color-links: #00acdc;
+}
+
 body {
   margin: 0;
   font-family: Roboto, Arial, Helvetica, sans-serif;
 }
 
 .header {
-  height: 60px;
   padding-inline: 50px;
   display: flex;
   justify-content: space-between;
@@ -18,12 +21,17 @@ body {
 
 .nav__list {
   display: flex;
-  gap: 20px;
-
   margin: 0;
   padding: 0;
-
   list-style-type: none;
+}
+
+.nav__item {
+  margin-right: 20px;
+}
+
+.nav__item:last-child {
+  margin-right: 0;
 }
 
 .nav__link {
@@ -40,11 +48,11 @@ body {
 }
 
 .nav__link:hover {
-  color: #00acdc;
+  color: var(--color-links);
 }
 
 .is-active {
-  color: #00acdc;
+  color: var(--color-links);
 }
 
 .is-active::after {
@@ -57,5 +65,5 @@ body {
   width: 100%;
   height: 4px;
 
-  background-color: #00acdc;
+  background-color: var(--color-links);
 }
