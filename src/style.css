@@ -1,3 +1,7 @@
+:root {
+  --blue: #00acdc;
+}
+
 body {
   margin: 0;
   font-family: Roboto, sans-serif;
@@ -5,52 +9,58 @@ body {
   font-size: 12px;
 }
 
-ul {
-  display: flex;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-header {
-  padding: 0 50px;
-  align-items: center;
-  text-transform: uppercase;
+.header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  text-transform: uppercase;
 }
 
-a {
-  height: 60px;
+.logo {
   display: flex;
   align-items: center;
+  height: 60px;
+}
+
+.nav__list {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav__item {
+  margin-right: 20px;
+}
+
+.nav__item:last-child {
+  margin-right: 0;
+}
+
+.nav__link {
+  display: flex;
+  align-items: center;
+  height: 60px;
   color: #000;
   text-decoration: none;
 }
 
-li {
-  margin-right: 20px;
-}
-
-li:last-child {
-  margin-right: 0;
+.nav__link:hover {
+  color: var(--blue);
 }
 
 .is-active {
-  color: #00acdc;
   position: relative;
-}
-
-a:hover {
-  color: #00acdc;
+  color: var(--blue);
 }
 
 .is-active::after {
-  height: 4px;
   content: '';
-  width: 37px;
-  top: 56px;
-  border-radius: 8px;
-  background-color: #00acdc;
   position: absolute;
+  top: 56px;
+  width: 100%;
+  height: 4px;
+  background-color: var(--blue);
+  border-radius: 8px;
 }
