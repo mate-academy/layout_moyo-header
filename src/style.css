@@ -1,3 +1,60 @@
 body {
   margin: 0;
+  font-family: Roboto, Arial, sans-serif;
+}
+
+.header {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  padding: 0 40px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.header__logo {
+  display: block;
+  height: 40px;
+}
+
+.nav__list {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav__link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 80px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 14px;
+  color: #000;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.nav__link:hover {
+  color: #00acdc;
+}
+
+.nav__link--active {
+  color: #00acdc;
+}
+
+.nav__link--active::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  background-color: #00acdc;
+  content: "";
 }
