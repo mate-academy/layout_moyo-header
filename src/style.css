@@ -15,6 +15,11 @@ body {
   border-bottom: 1px solid #f5f5f5;
 }
 
+.header__logo-link {
+  display: block;
+  flex: none;
+}
+
 .header__logo {
   display: block;
   width: 40px;
@@ -24,6 +29,7 @@ body {
 .nav__list {
   display: flex;
   align-items: center;
+  width: max-content;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -38,81 +44,20 @@ body {
 }
 
 .nav__link {
-  position: relative;
-  display: flex;
-  align-items: center;
-  height: 60px;
+  display: block;
+  padding: 21px 0;
   font-size: 12px;
   font-weight: 500;
-  line-height: 14px;
-  color: #000;
+  line-height: 18px;
+  color: #060b35;
   text-decoration: none;
   text-transform: uppercase;
+  white-space: nowrap;
+  border-bottom: 4px solid transparent;
 }
 
-.nav__link:hover {
-  color: var(--color-blue);
-}
-
+.nav__link:hover,
 .nav__link.is-active {
   color: var(--color-blue);
+  border-bottom-color: var(--color-blue);
 }
-
-.nav__link.is-active::after {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  height: 4px;
-  background-color: var(--color-blue);
-  content: "";
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
